@@ -1,8 +1,8 @@
-The ALU can do multiple operations each accessible by its own pin : SUMS, AND, EOR, OR, and Shift Right.
+The ALU (CD) can do multiple operations each accessible by its own pin : SUMS, ANDS, EORS, ORS, and Shift Right (SRS).
 
 The ALU inputs data from A & B registers and output in the Adder hold register (ADD).
 
-It have 3 outputs for flags (Half-carry, Carry, Overflow) and 2 inputs for modes (Carry in, Decimal mode)
+It have 3 outputs for flags (Half-carry [HC], Carry [ACR], Overflow [AVR]) and 2 inputs for modes (Carry in [I/ADDC], Decimal mode [DAA})
 
 In my design, I will divide the ALU in 5 parts (1 for each possible operation).
 Each part will always be active so I'm planing on using 74hct245 to switch between each operation.
@@ -12,4 +12,7 @@ The first part to be designed will be the sums part since it is the main one and
 
 Half-carry will always be active since it's only connected to the decimal adders and depends on decimal mode (DAA) being active to work. The carry output will alternate between a decimal carry or a binary carry depending on the mode.
 
-I still don<t know if the overflow output depends on the decimal mode but for now, I will act as not (it<s only a Flag)
+I still don't know if the overflow output depends on the decimal mode but for now, I will act as not (it<s only a Flag)
+
+
+![111](https://github.com/TheParp/PRP-6502/assets/138150195/a7e983e4-a0aa-4136-b5df-d1c412dac107)
