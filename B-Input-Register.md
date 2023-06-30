@@ -3,4 +3,6 @@ The B input register can access data from either the DB or the ADL. It is also a
 3 inputs control the data in this register : DB/ADD (input data from DB), ADL/ADD (input data from ADL) and invDB/ADD (input inverted data from DB). 
 
 Since the data output of this register is directly connected to the ALU, the output is always enabled by hardware.
+
+
 ![B_register](https://github.com/TheParp/PRP-6502/assets/138150195/29571081-01a4-479d-93fd-d432977db87e)
