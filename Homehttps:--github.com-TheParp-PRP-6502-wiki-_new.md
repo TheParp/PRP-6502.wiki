@@ -18,3 +18,15 @@ https://www.righto.com/2013/01/a-small-part-of-6502-chip-explained.html
 BDC Logic inspiration
 https://www.eeeguide.com/bcd-adder-circuit/
 
+
+Circuit design software
+https://www.kicad.org/
+
+
+Great Forum
+https://www.eevblog.com/forum/index.php
+
+
+Where I buy my stuff
+https://www.mouser.ca/
+
