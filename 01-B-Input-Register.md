@@ -8,3 +8,6 @@ I don't see any CLK input. I Will presume that CLK2 is the one to use on data.
 
 
 ![B_register](https://github.com/TheParp/PRP-6502/assets/138150195/29571081-01a4-479d-93fd-d432977db87e)
+
+![Bregister](https://github.com/TheParp/PRP-6502/assets/138150195/d40d0579-f9b0-4ef8-aab1-de9f0ea30058)
+
