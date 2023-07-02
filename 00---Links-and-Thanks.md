@@ -35,3 +35,6 @@ https://www.eevblog.com/forum/index.php
 Where I buy my stuff
 https://www.mouser.ca/
 
+Another simillar project
+https://lateblt.livejournal.com/87418.html
+
