@@ -4,7 +4,7 @@ The B input register can access data from either the DB or the ADL. It is also a
 
 Since the data output of this register is directly connected to the ALU, the output is always enabled by hardware.
 
-I don't see any CLK input. I Will presume that CLK2 is the one to use on data.
+I don't see any CLK input. I Will presume that PHI1 is the one to use on data.
 
 
 ![B_register](https://github.com/TheParp/PRP-6502/assets/138150195/29571081-01a4-479d-93fd-d432977db87e)
