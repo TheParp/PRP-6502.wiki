@@ -10,6 +10,9 @@ https://eater.net/
 Great library for the 6502 processor
 https://6502.org/
 
+6502 Data Path
+https://www.nesdev.org/wiki/Visual6502wiki/6502_datapath
+
 
 Overflow Logic inspiration
 https://www.righto.com/2013/01/a-small-part-of-6502-chip-explained.html
