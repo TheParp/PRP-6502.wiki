@@ -6,8 +6,10 @@ Ressources links:
 The God of Breadboard computing
 https://eater.net/
 
+Datasheet
+https://www.princeton.edu/~mae412/HANDOUTS/Datasheets/6502.pdf
 
-Great library for the 6502 processor
+Great site for the 6502 processor
 https://6502.org/
 
 6502 Data Path
