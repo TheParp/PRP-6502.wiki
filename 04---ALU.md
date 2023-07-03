@@ -44,3 +44,6 @@ The SRS shift right the bits from A input register and carry the Lower bit. Carr
 This part of the ALU control the output of the ALU. It will store the result of the operation and present it to the selected bus (SB or ADL). There are 3 controls for this register : ADD/ADL, ADD/SB(0-6) and ADD/SB(7). Meaning that the ADD can sent bit 0-6 AND/OR 7 on the SB output bus.
 
 ![111](https://github.com/TheParp/PRP-6502/assets/138150195/a7e983e4-a0aa-4136-b5df-d1c412dac107)
+
+![222](https://github.com/TheParp/PRP-6502/assets/138150195/e3cbcb56-a936-4e45-907d-72d0db884dab)
+
