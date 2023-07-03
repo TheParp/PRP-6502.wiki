@@ -9,7 +9,7 @@ Each part will always be active so I'm planing on using 74hct245 to switch betwe
 
 ## SUMS
 
-The first part to be designed will be the sums part since it is the main one and that it will control overflow, carry, half-carry, carry in and decimal mode.
+The first part to be designed will be the sums part since it is the main one and that it will control overflow, carry, half-carry, carry in and will have to act differently depending if its in decimal mode or not.
 
 Half-carry will always be active since it's only connected to the decimal adders and depends on decimal mode (DAA) being active to work. 
 
