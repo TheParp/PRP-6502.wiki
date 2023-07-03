@@ -6,13 +6,23 @@ It have 3 outputs for flags (Half-carry [HC], Carry [ACR], Overflow [AVR]) and 2
 
 In my design, I will divide the ALU in 5 parts (1 for each possible operation).
 Each part will always be active so I'm planing on using 74hct245 to switch between each operation.
-SUMS
+
+## SUMS
 
 The first part to be designed will be the sums part since it is the main one and that it will control overflow, carry, half-carry, carry in and decimal mode.
 
-Half-carry will always be active since it's only connected to the decimal adders and depends on decimal mode (DAA) being active to work. The carry output will alternate between a decimal carry or a binary carry depending on the mode.
+Half-carry will always be active since it's only connected to the decimal adders and depends on decimal mode (DAA) being active to work. 
+
+The carry output will alternate between a decimal carry or a binary carry depending on the mode. More about that, it will also be activated when the ALU uses operation SRS (shift right)
 
 I still don't know if the overflow output depends on the decimal mode but for now, I will act as not (it<s only a Flag)
 
+## ANDS, EORS, ORS
+
+These part are very simple. Only gates will drive those operations.
+
+## SRS (shift Right)
+
+The SRS shift right the bits from A input register and carry the Lower bit. Carry In from Instructions replace the higher bit. That means that I have to design a switching circuit to send the carry from SUMS or from SRS to the Flag register.
 
 ![111](https://github.com/TheParp/PRP-6502/assets/138150195/a7e983e4-a0aa-4136-b5df-d1c412dac107)
