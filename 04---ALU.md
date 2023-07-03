@@ -17,13 +17,27 @@ The carry output will alternate between a decimal carry or a binary carry depend
 
 I still don't know if the overflow output depends on the decimal mode but for now, I will act as not (it<s only a Flag)
 
+![222](https://github.com/TheParp/PRP-6502/assets/138150195/dbf27ada-19cd-4e56-9d07-dfc206f64f22)
+
+
 ## ANDS, EORS, ORS
 
 These part are very simple. Only gates will drive those operations.
 
+![111](https://github.com/TheParp/PRP-6502/assets/138150195/35e3f109-b812-4cb4-9a0c-3892d7dc7bb7)
+
+![222](https://github.com/TheParp/PRP-6502/assets/138150195/a40666bd-314b-423c-8386-426f539086c2)
+
+![333](https://github.com/TheParp/PRP-6502/assets/138150195/4ec18ee2-b17d-4366-8f06-df70b1b76ca8)
+
+
 ## SRS (shift Right)
 
 The SRS shift right the bits from A input register and carry the Lower bit. Carry In from Instructions replace the higher bit. That means that I have to design a switching circuit to send the carry from SUMS or from SRS to the Flag register.
+
+![111](https://github.com/TheParp/PRP-6502/assets/138150195/0dd01531-e266-45f0-bd1b-8c6ac2b32b1d)
+
+
 
 ## ADD (Adder Hold Register)
 
