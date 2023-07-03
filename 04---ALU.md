@@ -25,4 +25,8 @@ These part are very simple. Only gates will drive those operations.
 
 The SRS shift right the bits from A input register and carry the Lower bit. Carry In from Instructions replace the higher bit. That means that I have to design a switching circuit to send the carry from SUMS or from SRS to the Flag register.
 
+## ADD (Adder Hold Register)
+
+This part of the ALU control the output of the ALU. It will store the result of the operation and present it to the selected bus (SB or ADL). There are 3 controls for this register : ADD/ADL, ADD/SB(0-6) and ADD/SB(7). Meaning that the ADD can sent bit 0-6 AND/OR 7 on the SB output bus.
+
 ![111](https://github.com/TheParp/PRP-6502/assets/138150195/a7e983e4-a0aa-4136-b5df-d1c412dac107)
