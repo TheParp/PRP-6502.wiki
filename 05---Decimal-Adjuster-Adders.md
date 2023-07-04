@@ -4,6 +4,8 @@ DSA would be the control for decimal substractions. It would add 10 to the two h
 
 I found this thread on 6502.org http://forum.6502.org/viewtopic.php?f=8&t=2208&start=135 that try to explain the timing and the activation sequence of the BCD mode but by this info (10 years ago), DSA would add 6 to the result and that is contrary to what is shown in the main diagram.
 
+Here a document that explains Subs and Adds in chapter 5 http://retro.hansotten.nl/uploads/books/Programming_and_Interfacing_6502_with_Experiments.pdf
+
 Maybe all the software is supposed to work with normally high?
 
 The logic gates to control the adder is on the big diagram so I will design it that way. Its output will always be available to the Accumulator(AC) via wires.
