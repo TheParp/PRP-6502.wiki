@@ -37,7 +37,7 @@ The SRS shift right the bits from A input register and carry the Lower bit. Carr
 
 ![111](https://github.com/TheParp/PRP-6502/assets/138150195/0dd01531-e266-45f0-bd1b-8c6ac2b32b1d)
 
-
+I recently found this video, explaining what happens to the carry in the case of a shift right. Apparently, there would be a register missing in the original version That is anable, hardware like, to make the rotate operation. I should be able to add a ROR operation on harware
 
 ## ADD (Adder Hold Register)
 
