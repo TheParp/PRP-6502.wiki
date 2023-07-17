@@ -15,7 +15,7 @@ Half-carry will always be active since it's only connected to the decimal adders
 
 The carry output will alternate between a decimal carry or a binary carry depending on the mode. More about that, it will also be activated when the ALU uses operation SRS (shift right)
 
-I still don't know if the overflow output depends on the decimal mode but for now, I will act as not (it<s only a Flag)
+The overflow Flag output should change depending on using or not the decimal mode
 
 ![222](https://github.com/TheParp/PRP-6502/assets/138150195/dbf27ada-19cd-4e56-9d07-dfc206f64f22)
 
